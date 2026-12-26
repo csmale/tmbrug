@@ -2,7 +2,7 @@
 const mqtt = require('mqtt');
 
 const tmbrug_url = "https://www.vaarweginformatie.nl/frp/api/geodynamic/bridge/details/?isrs=NLMSS002270445300084";
-const mqtt_host = "mqtt://192.168.0.151";
+const mqtt_host = "mqtt://mqtt.home.colinsmale.eu";
 const mqtt_opts = {
     topic: "termeerbrug"
 };
